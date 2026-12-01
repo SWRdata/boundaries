@@ -2,7 +2,7 @@
   import Highlight, { HighlightSvelte } from "svelte-highlight";
   import typescript from "svelte-highlight/languages/typescript";
   import githubStyle from "svelte-highlight/styles/github";
-  import siteData from "$lib/site.json";
+  import siteData from "#lib/site.json";
 
   let {
     date = $bindable(),

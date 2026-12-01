@@ -1,9 +1,9 @@
 <script lang="ts">
   import { DesignTokens } from "@swr-data-lab/components";
-  import App from "$lib/App.svelte";
-  import siteData from "$lib/site.json";
+  import App from "#lib/App.svelte";
+  import siteData from "#lib/site.json";
 
-  import screenshot from "$lib/assets/screenshot.png";
+  import screenshot from "#lib/assets/screenshot.png";
 
   import { page } from "$app/state";
 </script>
