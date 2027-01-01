@@ -27,7 +27,7 @@
     "vitest": "^4.1.12"
   },
   "dependencies": {
-    "@swr-data-lab/components": "^3.19",
+    "@swr-data-lab/components": "^4.1",
     "svelte-highlight": "^7.27.1"
   }
 }
